@@ -33,7 +33,7 @@ export default function HomePage({ onGoServices }) {
           <SectionHeading
             eyebrow="Approach"
             title="Built for clarity, not clutter"
-            description="We focus on systems that are clean, useful, and practical. The goal is not to add complexity, but to help businesses run better with stronger software and thoughtful AI integration."
+            description="We design systems that are clean, practical, and built to last. Our goal isn’t to add complexity — it’s to help businesses run better through thoughtful software and well-integrated AI."
           />
         </div>
         <div className="soft-card tinted soft-card-spacious">
